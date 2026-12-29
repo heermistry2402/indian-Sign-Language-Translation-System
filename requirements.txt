@@ -1,0 +1,13 @@
+opencv-python
+# 0.10.14 supports Python 3.9 and the HandLandmarker Tasks API used here.
+mediapipe==0.10.14
+numpy
+scikit-learn
+joblib
+pyttsx3
+# Optional: enables the CNN model (as written in the research paper).
+# If TensorFlow is not installed, train_model.py automatically uses a
+# neural-network (MLP) classifier from scikit-learn instead.
+# tensorflow
+# Web version (server.py + frontend/)
+flask
