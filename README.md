@@ -135,9 +135,6 @@ The included model (`models/sign_mlp.joblib`) is trained on **`dataset/sign_data
 
 > Full per-class precision, recall, and F1 scores are available in [`models/report.txt`](models/report.txt).
 
-<div align="center">
-  <img src="models/confusion_matrix.png" alt="ISL Model Confusion Matrix" width="600" />
-</div>
 
 ---
 
