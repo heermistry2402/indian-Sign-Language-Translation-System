@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/isl-hero-bg.jpg" alt="Indian Sign Language Translation System Banner" width="100%" />
+
 
 # AI Indian Sign Language (ISL) Translation System
 
